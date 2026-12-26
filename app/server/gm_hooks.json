@@ -1,0 +1,33 @@
+{
+  "allow_remote": false,
+  "hooks": [
+    {
+      "name": "_keqing-m43-wave",
+      "desc": "刻晴 M43(24244) 开启剑气：线程安全版（只写 app/client/keqing_m43.cmd，由 bh3patch 主线程在进程内扫描/写入 24244 行 84 字节 -> slot1=1159，slot2/3 清空）。需先在客户端打开刻晴 M43 武器详情界面；只改内存，关游戏即还原",
+      "cmd": "..\\tools\\python\\python.exe ..\\tools\\keqing_m43_gm.py --wave",
+      "cwd": ".",
+      "timeout": 30
+    },
+    {
+      "name": "_keqing-m43-status",
+      "desc": "只读：读 bh3patch 写的 app/client/keqing_m43_state.txt，返回本局刻晴 M43 剑气是否已开启。不扫内存，面板打开时自动调",
+      "cmd": "..\\tools\\python\\python.exe ..\\tools\\keqing_m43_gm.py --status",
+      "cwd": ".",
+      "timeout": 15
+    },
+    {
+      "name": "主界面：隐藏全部UI",
+      "desc": "隐藏主界面全部 2D UI（出击/女武神/状态栏/聊天/UID 等），保留 3D 场景的飘舞樱花特效与人物模型。线程安全：只写命令文件，由 bh3patch.dll 在 Unity 主线程 SetActive(false) 执行；需客户端加载新版 bh3patch.dll 并进入主界面",
+      "cmd": "..\\tools\\python\\python.exe ..\\tools\\main_ui_hide.py --hide",
+      "cwd": ".",
+      "timeout": 30
+    },
+    {
+      "name": "困兽关卡：开启入口（入口挂载主线1-1）",
+      "desc": "在客户端进程内热 hook 安装困兽关卡(125903)入口：入口挂载在主线 1-1 —— 点此按钮（主界面即可，无需在准备页）后在客户端进入「主线 1-1 的进图准备页」点开始，即进入困兽关卡。若点按钮时已停在主线1-1准备页，请退回再重进一次准备页。仅本局运行期生效，重启客户端失效",
+      "cmd": "..\\tools\\python\\python.exe ..\\tools\\actsouls_gm.py --arm",
+      "cwd": ".",
+      "timeout": 30
+    }
+  ]
+}

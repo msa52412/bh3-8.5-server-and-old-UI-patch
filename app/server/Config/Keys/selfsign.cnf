@@ -1,0 +1,11 @@
+[req]
+distinguished_name = dn
+x509_extensions = v3
+prompt = no
+
+[dn]
+CN = *.bh3.com
+O = BH3Local
+
+[v3]
+subjectAltName = DNS:outer-dp-pc01.bh3.com,DNS:outer-dp-beta-release.bh3.com,DNS:autopatchcn.bh3.com,DNS:bh3.com,DNS:www.bh3.com,DNS:api-sdk.mihoyo.com,DNS:sdk-static.mihoyo.com,DNS:sdk.mihoyo.com,DNS:hotfix-sdk.mihoyo.com,DNS:api-takumi.mihoyo.com,DNS:account.mihoyo.com,DNS:user.mihoyo.com,DNS:passport-api.mihoyo.com,DNS:ann-api.mihoyo.com,DNS:minor-api.mihoyo.com,DNS:log-upload.mihoyo.com,DNS:webstatic.mihoyo.com,DNS:gameapi-account.mihoyo.com,DNS:sg-public-api.mihoyo.com,DNS:sandbox-sdk.mihoyo.com,DNS:api-beta-sdk.mihoyo.com,DNS:devapi-takumi.mihoyo.com,DNS:preapi-takumi.mihoyo.com,DNS:ptsapi-takumi.mihoyo.com,DNS:webstatic-test.mihoyo.com,DNS:global01.os.honkaiimpact3.com,DNS:westglobal01.honkaiimpact3.com,DNS:overseas01-client-report.honkaiimpact3.com,DNS:appsflyer-report.honkaiimpact3.com,DNS:bh3-sdk-os.hoyoverse.com,DNS:bh3-sdk-os-static.hoyoverse.com,DNS:sdk.hoyoverse.com,DNS:sdk-os-static.hoyoverse.com,DNS:api-account-os.hoyoverse.com,DNS:minor-api-os.hoyoverse.com,DNS:account.hoyoverse.com,DNS:webstatic.hoyoverse.com,DNS:log-upload-os.hoyoverse.com,DNS:sg-public-data-api.hoyoverse.com,DNS:sg-public-api.hoyoverse.com,DNS:account-pre.hoyoverse.com,DNS:abtest-api-data-sg.hoyoverse.com,DNS:webview.asia.bh3.com,DNS:api.geetest.com,DNS:static.geetest.com,DNS:gcaptcha4.geetest.com,DNS:monitor.geetest.com,DNS:voice.gcloudcs.com,DNS:sg.voice.gcloudcs.com,DNS:sg-announcement-common.hoyoverse.com,DNS:autopatchglb.honkaiimpact3.com,DNS:*.bh3.com,DNS:*.mihoyo.com,DNS:*.hoyoverse.com,DNS:*.honkaiimpact3.com,DNS:*.geetest.com,DNS:*.gcloudcs.com,IP:127.0.0.1

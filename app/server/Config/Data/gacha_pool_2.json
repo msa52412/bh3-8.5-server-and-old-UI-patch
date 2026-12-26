@@ -1,0 +1,220 @@
+{
+  "id": 2,
+  "gacha_type": 3,
+  "title": "精准补给",
+  "content": "本期 UP：星云二元 + 符华·侯爵（上/中/下）",
+  "title_image": "SpriteOutput/ShopTabIcons/IconShopGacha",
+  "bg_image": "event/Immediately/GachaPic/7.0_wbg2-1_truecolor2048",
+  "video_cg_key": "Himeko_Gacha",
+  "display_video_avatar": 712,
+  "gacha_id": 30115700,
+  "ticket_hcoin_cost": 280,
+  "ticket_material_id": 1102,
+  "display_max_times": 10,
+  "guarantee_count": 10,
+  "guarantee_up_count": 0,
+  "ex_id": 0,
+  "ex_energy_need": 210,
+  "ex_energy_per_draw": 50,
+  "up_avatar_id": 0,
+  "drops": [
+    {
+      "kind": "weapon",
+      "id": 21164,
+      "rarity": 5,
+      "num": 1,
+      "weight": 64,
+      "featured": true,
+      "pity": true
+    },
+    {
+      "kind": "weapon",
+      "id": 20553,
+      "rarity": 5,
+      "num": 1,
+      "weight": 32,
+      "featured": false,
+      "pity": true
+    },
+    {
+      "kind": "weapon",
+      "id": 20482,
+      "rarity": 5,
+      "num": 1,
+      "weight": 32,
+      "featured": false,
+      "pity": true
+    },
+    {
+      "kind": "weapon",
+      "id": 20156,
+      "rarity": 5,
+      "num": 1,
+      "weight": 32,
+      "featured": false,
+      "pity": true
+    },
+    {
+      "kind": "weapon",
+      "id": 20874,
+      "rarity": 5,
+      "num": 1,
+      "weight": 32,
+      "featured": false,
+      "pity": true
+    },
+    {
+      "kind": "weapon",
+      "id": 20463,
+      "rarity": 5,
+      "num": 1,
+      "weight": 32,
+      "featured": false,
+      "pity": true
+    },
+    {
+      "kind": "weapon",
+      "id": 20545,
+      "rarity": 5,
+      "num": 1,
+      "weight": 32,
+      "featured": false,
+      "pity": true
+    },
+    {
+      "kind": "stigmata",
+      "id": 32704,
+      "rarity": 5,
+      "num": 1,
+      "weight": 64,
+      "featured": true,
+      "pity": true
+    },
+    {
+      "kind": "stigmata",
+      "id": 32714,
+      "rarity": 5,
+      "num": 1,
+      "weight": 64,
+      "featured": true,
+      "pity": true
+    },
+    {
+      "kind": "stigmata",
+      "id": 32724,
+      "rarity": 5,
+      "num": 1,
+      "weight": 64,
+      "featured": true,
+      "pity": true
+    },
+    {
+      "kind": "stigmata",
+      "id": 32181,
+      "rarity": 5,
+      "num": 1,
+      "weight": 32,
+      "featured": false,
+      "pity": true
+    },
+    {
+      "kind": "stigmata",
+      "id": 32191,
+      "rarity": 5,
+      "num": 1,
+      "weight": 32,
+      "featured": false,
+      "pity": true
+    },
+    {
+      "kind": "stigmata",
+      "id": 32201,
+      "rarity": 5,
+      "num": 1,
+      "weight": 32,
+      "featured": false,
+      "pity": true
+    },
+    {
+      "kind": "stigmata",
+      "id": 32661,
+      "rarity": 5,
+      "num": 1,
+      "weight": 32,
+      "featured": false,
+      "pity": true
+    },
+    {
+      "kind": "stigmata",
+      "id": 32671,
+      "rarity": 5,
+      "num": 1,
+      "weight": 32,
+      "featured": false,
+      "pity": true
+    },
+    {
+      "kind": "stigmata",
+      "id": 32681,
+      "rarity": 5,
+      "num": 1,
+      "weight": 32,
+      "featured": false,
+      "pity": true
+    },
+    {
+      "kind": "stigmata",
+      "id": 32071,
+      "rarity": 5,
+      "num": 1,
+      "weight": 32,
+      "featured": false,
+      "pity": true
+    },
+    {
+      "kind": "stigmata",
+      "id": 32081,
+      "rarity": 5,
+      "num": 1,
+      "weight": 32,
+      "featured": false,
+      "pity": true
+    },
+    {
+      "kind": "stigmata",
+      "id": 32091,
+      "rarity": 5,
+      "num": 1,
+      "weight": 32,
+      "featured": false,
+      "pity": true
+    },
+    {
+      "kind": "stigmata",
+      "id": 32791,
+      "rarity": 5,
+      "num": 1,
+      "weight": 32,
+      "featured": false,
+      "pity": true
+    },
+    {
+      "kind": "stigmata",
+      "id": 32801,
+      "rarity": 5,
+      "num": 1,
+      "weight": 32,
+      "featured": false,
+      "pity": true
+    },
+    {
+      "kind": "stigmata",
+      "id": 32811,
+      "rarity": 5,
+      "num": 1,
+      "weight": 32,
+      "featured": false,
+      "pity": true
+    }
+  ]
+}

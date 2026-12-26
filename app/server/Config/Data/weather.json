@@ -1,0 +1,8 @@
+{
+  "mode": "lock",
+  "condition": 2,
+  "region": "",
+  "auto_ip": true,
+  "temp": 21,
+  "cache_seconds": 600
+}

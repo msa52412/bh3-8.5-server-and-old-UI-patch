@@ -1,0 +1,13 @@
+{
+  "unlock_all": true,
+  "unlock_by_weapon": true,
+  "default_level": 1,
+  "force_max_level": true,
+  "force_max_breach": true,
+  "auto_activate_skill": false,
+  "auto_sync_skill": false,
+  "force_level": 0,
+  "max_level": 0,
+  "skill_days": 0,
+  "extra_weapons": {}
+}

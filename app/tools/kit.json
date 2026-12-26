@@ -1,0 +1,6 @@
+{
+  "dll": "bin/bh3rpc.dll",
+  "game_exe": "../client/BH3.exe",
+  "module": "UserAssembly.dll",
+  "image_base": "0x180000000"
+}

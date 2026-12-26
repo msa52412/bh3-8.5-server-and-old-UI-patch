@@ -1,0 +1,23 @@
+slot	virtual_method	browse_or_base_value	old_vtable_proposal
+0-3	Equals/GetHashCode/GetType/InternalGetHashCode	FD4FCD0..FD4FD70	沿用 browse
+4	GetBindView	BasePageContext 5832E50	沿用 5832E50（旧类无覆盖；勿用 BaseContext.GetBindView 7B34F90）
+5	AddContextIdentifier	7B33850	沿用
+6	SetActive	BasePageContext 58340E0	沿用
+7	OnPCKeyTipsSettingChanged	7B34560	沿用
+8	InitOperationHints	7B349A0	沿用
+9	FixScreenMatch	BasePageContext 5833E90	沿用
+10	TryToCheckNotifyRemind	7B36020	沿用
+11	SonCmptsOnNotify	7AF7BA0	沿用
+12	SonCmptsOnPacket	7B372E0	沿用
+13	CacheUIReference	BaseContext 7B37330 (browse 未覆盖)	旧 9074330
+14	BindViewCallbacks	BaseContext 7B377E0 (browse 57EE220)	旧 90746B0
+15	SetupView	BaseContext 7B37370 (browse 57E8B30)	旧 9052600
+16	OnSetActive	BaseEx 42C9800 (browse 57E8BC0)	旧类无覆盖→用 BaseEx 42C9800
+17	Destroy	BaseEx 42C9980 (browse 57E9C40)	旧 905BE60
+18	ProcessDestoryAllChildDialogs	BasePageContext 58343A0	沿用
+19	SetupGaussianBlurCmpt	browse 57E9E00（新页专有/基类无同名）	旧类无此方法，建议不要抄 browse 该槽
+20-31	PageContextView/基础虚方法	见 browse 表	旧类无覆盖→用基类实现
+32	OnLandedFromBackPage	BasePageContext 5834570	旧 9050A10
+33	Clear	BaseEx 42C9A00 (browse 57E9700)	旧类无覆盖→用 BaseEx 42C9A00
+34-45	PageContextView/基础虚方法	见 browse 表	旧类无覆盖→用基类实现
+46-59	browse 新页专有虚槽(OnDoBackPageInner/GlobalGeneralBackCallback/RefreshAvatarTitle/OnLandedFromBackPage 2 等)	browse 专属	旧类大概率不需要，旧 vtable 长度≈46 即可；slot58 若框架会调，再考虑填旧 9050A10

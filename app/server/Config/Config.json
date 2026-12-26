@@ -1,0 +1,52 @@
+{
+  "HttpServer": {
+    "BindAddress": "0.0.0.0",
+    "PublicAddress": "192.168.0.103",
+    "Port": 80,
+    "HttpsPort": 443,
+    "CertPath": "Config/Keys/leaf.pfx",
+    "CertPassword": "kiana"
+  },
+  "GameServer": {
+    "BindAddress": "0.0.0.0",
+    "PublicAddress": "192.168.0.103",
+    "Port": 21000,
+    "KcpAliveMs": 45000,
+    "DatabaseName": "kiana.db",
+    "GameServerId": "KianaBH",
+    "GameServerName": "KianaBH"
+  },
+  "Path": {
+    "ResourcePath": "Resources",
+    "ConfigPath": "Config",
+    "DatabasePath": "Config/Database",
+    "HandbookPath": "Config/Handbook",
+    "LogPath": "Config/Logs",
+    "DataPath": "Config/Data",
+    "StaticPath": "Static"
+  },
+  "ServerOption": {
+    "Language": "EN",
+    "FallbackLanguage": "EN",
+    "DefaultPermissions": [
+      "Admin"
+    ],
+    "ServerProfile": {
+      "Name": "Ai-Chan",
+      "Uid": 80,
+      "AvatarId": 3201,
+      "DressId": 593201,
+      "FrameId": 200001,
+      "HeadId": 161080
+    },
+    "AutoCreateUser": true,
+    "SavePersonalDebugFile": false,
+    "AutoSendResponseWhenNoHandler": false,
+    "EnableDebug": true,
+    "DebugMessage": true,
+    "DebugDetailMessage": true,
+    "DebugNoHandlerPacket": true,
+    "SaveIntervalSeconds": 3,
+    "SaveOnLogout": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "server_source": "kiana",
+  "proxy_mode": "off",
+  "proxy_scope": "game",
+  "proxy_offline": 0,
+  "start_game": 1,
+  "client_dir": "",
+  "host_override": "",
+  "auto_fix_host": 1,
+  "auto_free_ports": 1,
+  "ports": {
+    "mongo": 27017,
+    "game": 16100,
+    "http": 80,
+    "https": 443,
+    "proxy": 8891,
+    "kcp": 21000
+  },
+  "wait": {
+    "mongo": 30,
+    "server": 40,
+    "proxy": 25
+  },
+  "server_log": 1,
+  "kiana_console": 0
+}

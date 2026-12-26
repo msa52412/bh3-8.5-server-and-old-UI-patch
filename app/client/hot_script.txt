@@ -1,0 +1,29 @@
+# hot_script.txt —— 改完保存，游戏主线程下一帧自动重载执行（不需要编 DLL/重启）
+# 寄存器：$0..$9（u64），每轮脚本开始清零。
+# 支持：base / ua / set / add / sub / ld64 / ld32 / ld8 / st64 / st32 / st8 / call / abortz / abortnz / log / logr
+# 结果写到同目录 hot_out.txt。
+# 注意：ld*/st* 拒绝 < 0x10000 的地址；解引用未知指针前先 abortz 拦空值。
+
+# 示例 1：读 UserAssembly 的 PE 头（验证通路）
+base $0
+ld32 $1 $0
+logr $1
+log 上面低 16 位应为 0x5A4D（MZ）
+
+# 示例 2：计算一个 RVA 地址（不调用，只演示）
+# ua $2 0x904FEE0
+# logr $2
+
+# 示例 3：按 ABI 调一个函数（fn 地址，最多 6 个参数；$0 接返回值，写 - 则丢弃）
+# ua $3 0x1234567
+# call $0 $3 0x0 0x0 0x0 0x0 0x0 0x0
+# logr $0
+
+# 示例 4：操作字段（st 会临时 VirtualProtect 成可写再还原）
+# ua $4 0x9000000
+# st32 $4 0x1
+# ld32 $5 $4
+# logr $5
+
+# 示例 5：在进程内加载一个新 DLL（不重启）
+# call - 0x7FF...   # LoadLibraryA 地址需从 kernel32 查；或先调 GetModuleHandle/GetProcAddress

@@ -1,0 +1,67 @@
+{
+  "id": 1,
+  "gacha_type": 5,
+  "title": "扩充补给",
+  "content": "本期 UP：真红骑士·月蚀",
+  "title_image": "SpriteOutput/ShopTabIcons/IconShopGacha",
+  "bg_image": "event/Immediately/GachaPic/7.0_wbg1-1_truecolor2048",
+  "video_cg_key": "Himeko_Gacha",
+  "display_video_avatar": 412,
+  "gacha_id": 30115600,
+  "ticket_hcoin_cost": 280,
+  "ticket_material_id": 1103,
+  "display_max_times": 100,
+  "guarantee_count": 10,
+  "guarantee_up_count": 100,
+  "ex_id": 2,
+  "ex_energy_need": 100,
+  "ex_energy_per_draw": 50,
+  "up_avatar_id": 412,
+  "drops": [
+    {
+      "kind": "avatarCard",
+      "id": 60412,
+      "rarity": 3,
+      "num": 1,
+      "weight": 57,
+      "featured": true,
+      "pity": false
+    },
+    {
+      "kind": "avatarCard",
+      "id": 62101,
+      "rarity": 2,
+      "num": 1,
+      "weight": 202,
+      "featured": false,
+      "pity": true
+    },
+    {
+      "kind": "avatarCard",
+      "id": 60104,
+      "rarity": 2,
+      "num": 1,
+      "weight": 202,
+      "featured": false,
+      "pity": true
+    },
+    {
+      "kind": "avatarCard",
+      "id": 60302,
+      "rarity": 2,
+      "num": 1,
+      "weight": 202,
+      "featured": false,
+      "pity": true
+    },
+    {
+      "kind": "avatarCard",
+      "id": 60711,
+      "rarity": 2,
+      "num": 1,
+      "weight": 202,
+      "featured": false,
+      "pity": true
+    }
+  ]
+}

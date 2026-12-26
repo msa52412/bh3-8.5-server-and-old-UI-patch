@@ -1,0 +1,315 @@
+[
+  {
+    "SpaceShipConfigID": 0,
+    "FKJOBJIPELL": false,
+    "Display": true,
+    "SpecialTag": false,
+    "ThemeUIConfig": 0,
+    "RandomThemeBGM": 0,
+    "SpecialConfigList": [
+      0
+    ],
+    "ThemeBGMConfigList": [
+      401998,
+      401999
+    ],
+    "PMGHIFHMEGO": [
+      401998,
+      401999,
+      402000
+    ],
+    "WeatherGroupConfig": 1,
+    "ThemeName": {
+      "Hash": 1607376964
+    },
+    "ThemeDesc": {
+      "Hash": 1324956362
+    },
+    "ThemeGetDesc": {
+      "Hash": -1390599181
+    },
+    "ThemeBGSmall": "SpriteOutput/SpaceShip/Tab/Tab01",
+    "ThemeBGLarge": "SpriteOutput/SpaceShip/Bg/Bg01",
+    "ThemeTagList": [],
+    "GiftDesc": {
+      "Hash": -1935531959
+    },
+    "GiftBGPath": "SpriteOutput/SpaceShip/Tab/Tab01"
+  },
+  {
+    "SpaceShipConfigID": 400001,
+    "FKJOBJIPELL": false,
+    "Display": false,
+    "SpecialTag": false,
+    "ThemeUIConfig": 100,
+    "RandomThemeBGM": 0,
+    "SpecialConfigList": [
+      101,
+      102
+    ],
+    "ThemeBGMConfigList": [
+      401000
+    ],
+    "PMGHIFHMEGO": [
+      401000
+    ],
+    "WeatherGroupConfig": 1,
+    "ThemeName": {
+      "Hash": -1688108603
+    },
+    "ThemeDesc": {
+      "Hash": 1729063243
+    },
+    "ThemeGetDesc": {
+      "Hash": -782723596
+    },
+    "ThemeBGSmall": "SpriteOutput/LevelDetailPic/ScenePicArcCity09",
+    "ThemeBGLarge": "SpriteOutput/LevelDetailPic/ScenePicArcCity09",
+    "ThemeTagList": [],
+    "GiftDesc": {
+      "Hash": 701627396
+    },
+    "GiftBGPath": "SpriteOutput/LevelDetailPic/ScenePicArcCity09"
+  },
+  {
+    "SpaceShipConfigID": 400002,
+    "FKJOBJIPELL": false,
+    "Display": true,
+    "SpecialTag": false,
+    "ThemeUIConfig": 0,
+    "RandomThemeBGM": 3,
+    "SpecialConfigList": [
+      0
+    ],
+    "ThemeBGMConfigList": [
+      401000,
+      401001
+    ],
+    "PMGHIFHMEGO": [
+      401000,
+      401001
+    ],
+    "WeatherGroupConfig": 2,
+    "ThemeName": {
+      "Hash": -705871638
+    },
+    "ThemeDesc": {
+      "Hash": 2147240484
+    },
+    "ThemeGetDesc": {
+      "Hash": 1591259804
+    },
+    "ThemeBGSmall": "SpriteOutput/SpaceShip/Tab/Tab02",
+    "ThemeBGLarge": "SpriteOutput/SpaceShip/Bg/Bg02",
+    "ThemeTagList": [
+      2,
+      4
+    ],
+    "GiftDesc": {
+      "Hash": 701627397
+    },
+    "GiftBGPath": "SpriteOutput/SpaceShip/Tab/Tab02"
+  },
+  {
+    "SpaceShipConfigID": 400003,
+    "FKJOBJIPELL": false,
+    "Display": true,
+    "SpecialTag": false,
+    "ThemeUIConfig": 0,
+    "RandomThemeBGM": 4,
+    "SpecialConfigList": [
+      0
+    ],
+    "ThemeBGMConfigList": [
+      401002,
+      401003,
+      401004
+    ],
+    "PMGHIFHMEGO": [
+      401002,
+      401003,
+      401004
+    ],
+    "WeatherGroupConfig": 3,
+    "ThemeName": {
+      "Hash": -705871637
+    },
+    "ThemeDesc": {
+      "Hash": 2147240485
+    },
+    "ThemeGetDesc": {
+      "Hash": 1591259804
+    },
+    "ThemeBGSmall": "SpriteOutput/SpaceShip/Tab/Tab03",
+    "ThemeBGLarge": "SpriteOutput/SpaceShip/Bg/Bg03",
+    "ThemeTagList": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "GiftDesc": {
+      "Hash": 701627398
+    },
+    "GiftBGPath": "SpriteOutput/SpaceShip/Tab/Tab03"
+  },
+  {
+    "SpaceShipConfigID": 400004,
+    "FKJOBJIPELL": false,
+    "Display": true,
+    "SpecialTag": false,
+    "ThemeUIConfig": 0,
+    "RandomThemeBGM": 5,
+    "SpecialConfigList": [
+      0
+    ],
+    "ThemeBGMConfigList": [
+      401005,
+      401006
+    ],
+    "PMGHIFHMEGO": [
+      401005,
+      401006
+    ],
+    "WeatherGroupConfig": 4,
+    "ThemeName": {
+      "Hash": -705871636
+    },
+    "ThemeDesc": {
+      "Hash": 2147240486
+    },
+    "ThemeGetDesc": {
+      "Hash": 1591259803
+    },
+    "ThemeBGSmall": "SpriteOutput/SpaceShip/Tab/Tab04",
+    "ThemeBGLarge": "SpriteOutput/SpaceShip/Bg/Bg04",
+    "ThemeTagList": [
+      2,
+      4,
+      5
+    ],
+    "GiftDesc": {
+      "Hash": 701627399
+    },
+    "GiftBGPath": "SpriteOutput/SpaceShip/Tab/Tab04"
+  },
+  {
+    "SpaceShipConfigID": 400005,
+    "FKJOBJIPELL": false,
+    "Display": true,
+    "SpecialTag": true,
+    "ThemeUIConfig": 0,
+    "RandomThemeBGM": 0,
+    "SpecialConfigList": [
+      0
+    ],
+    "ThemeBGMConfigList": [
+      401010
+    ],
+    "PMGHIFHMEGO": [
+      401010
+    ],
+    "WeatherGroupConfig": 5,
+    "ThemeName": {
+      "Hash": -705871635
+    },
+    "ThemeDesc": {
+      "Hash": 2147240487
+    },
+    "ThemeGetDesc": {
+      "Hash": 1591259803
+    },
+    "ThemeBGSmall": "SpriteOutput/SpaceShip/Tab/Tab05",
+    "ThemeBGLarge": "SpriteOutput/SpaceShip/Bg/Bg05",
+    "ThemeTagList": [
+      2,
+      4,
+      5
+    ],
+    "GiftDesc": {
+      "Hash": 701627400
+    },
+    "GiftBGPath": "SpriteOutput/SpaceShip/Tab/Tab05"
+  },
+  {
+    "SpaceShipConfigID": 400006,
+    "FKJOBJIPELL": false,
+    "Display": true,
+    "SpecialTag": false,
+    "ThemeUIConfig": 0,
+    "RandomThemeBGM": 6,
+    "SpecialConfigList": [
+      0
+    ],
+    "ThemeBGMConfigList": [
+      401008,
+      401009,
+      401011
+    ],
+    "PMGHIFHMEGO": [
+      401008,
+      401009,
+      401011
+    ],
+    "WeatherGroupConfig": 6,
+    "ThemeName": {
+      "Hash": -705871634
+    },
+    "ThemeDesc": {
+      "Hash": 2147240488
+    },
+    "ThemeGetDesc": {
+      "Hash": 1591259803
+    },
+    "ThemeBGSmall": "SpriteOutput/SpaceShip/Tab/Tab06",
+    "ThemeBGLarge": "SpriteOutput/SpaceShip/Bg/Bg06",
+    "ThemeTagList": [
+      2,
+      4,
+      5
+    ],
+    "GiftDesc": {
+      "Hash": 701627401
+    },
+    "GiftBGPath": "SpriteOutput/SpaceShip/Tab/Tab06"
+  },
+  {
+    "SpaceShipConfigID": 400007,
+    "FKJOBJIPELL": true,
+    "Display": true,
+    "SpecialTag": false,
+    "ThemeUIConfig": 0,
+    "RandomThemeBGM": 0,
+    "SpecialConfigList": [
+      0
+    ],
+    "ThemeBGMConfigList": [
+      401008,
+      401009,
+      401011
+    ],
+    "PMGHIFHMEGO": [
+      401008,
+      401009,
+      401011,
+      401012
+    ],
+    "WeatherGroupConfig": 1,
+    "ThemeName": {
+      "Hash": -705871633
+    },
+    "ThemeDesc": {
+      "Hash": 2147240489
+    },
+    "ThemeGetDesc": {
+      "Hash": 1591259808
+    },
+    "ThemeBGSmall": "SpriteOutput/SpaceShip/Tab/Tab07",
+    "ThemeBGLarge": "SpriteOutput/SpaceShip/Bg/Bg07",
+    "ThemeTagList": [],
+    "GiftDesc": {
+      "Hash": 701627401
+    },
+    "GiftBGPath": "SpriteOutput/SpaceShip/Tab/Tab06"
+  }
+]

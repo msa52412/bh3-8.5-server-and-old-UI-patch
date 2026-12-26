@@ -1,0 +1,43 @@
+{
+  "100001": {
+    "3": {
+      "BattleConfigId": 200052,
+      "SplitIndex": 3,
+      "CurGroupId": 20300,
+      "MonsterProgress": 84,
+      "Score": 3900,
+      "MaxScore": 3900,
+      "GroupLevel": 34,
+      "LastBattleId": 0,
+      "FinishedGroups": [
+        20000,
+        20100,
+        20200
+      ],
+      "GroupBonus": {},
+      "GroupProgress": {},
+      "PartialProgress": {
+        "20200": 84
+      },
+      "BattleGear": {}
+    },
+    "2": {
+      "BattleConfigId": 50008,
+      "SplitIndex": 0,
+      "CurGroupId": 2503,
+      "MonsterProgress": 886,
+      "Score": 0,
+      "MaxScore": 0,
+      "GroupLevel": 34,
+      "LastBattleId": 16,
+      "FinishedGroups": [],
+      "GroupBonus": {},
+      "GroupProgress": {
+        "121": 0,
+        "2503": 886
+      },
+      "PartialProgress": {},
+      "BattleGear": {}
+    }
+  }
+}
